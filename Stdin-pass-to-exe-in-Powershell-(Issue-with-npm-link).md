@@ -18,8 +18,6 @@ if ($PSVersionTable.PSVersion -lt "6.0" -or $IsWindows) {
 }
 $ret = 0
 
-# if ($myinvocation.expectingInput) { $input | & $path  @args } else { & $path  @args }
-
 if (Test-Path "$basedir/$node") {
   $node = "$basedir/$node"
 }
