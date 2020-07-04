@@ -14,6 +14,7 @@ If(-not(Get-InstalledModule WindowsCompatibility -ErrorAction silentlycontinue))
 ## Uninstall Module
 
 ```ps1
+Uninstall-Module -name WindowsCompatibility
 Get-InstalledModule -Name WindowsCompatibility | Uninstall-Module
 ```
 
